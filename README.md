@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hey all, I'm LauraCobra 🐛
 
-<!--
-**LauraCobra/LauraCobra** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+QA engineer who loves meditation and indie games
 
-Here are some ideas to get you started:
+> Just a dev and a terminal. | Mobile developer | HTML & CSS | speaks Serbian ⚡ 💡
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Tech I use:** `C` · `Zig` · `Go & PostgreSQL` · `Julia` · `Python & SQL` · `TypeScript & Next.js`
+
+### Things I'm into
+
+- type systems
+- web performance
+- APIs
+
+### A few things about me
+
+- 🌱 Learning Polish and Greek
+- 🎯 Interested in type systems and web performance
+- ⚡ Loves music
